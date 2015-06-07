@@ -15,9 +15,8 @@ Project Ion is established to understand these disparities and to equip people w
 
 ***
 
-## Let's get started in 5 steps:
+## Let's get started in 4 steps:
 1. First, it's important to ensure the survey data is of [high quality](https://github.com/gtoonstra/project-ion/wiki/How-to-guarantee-the-quality-of-survey-data).
 2. The first thing to do is to [post process your photos](https://github.com/gtoonstra/project-ion/wiki/Post-processing-tools) with any of the tools capable to do this. The output of these are usually orthomosaics and digital elevation models.
-3. Don't stop here!  Use the data artifacts from 2 to derive other data like contour maps, cross sections, volume measurements, whatever is of interest to your customer. [Go to this page](https://github.com/gtoonstra/project-ion/wiki/List-of-artifacts) to see the possibilities and follow the videos, tutorials and workflows on how it's done.
-4. Don't forget to cross validate your data with data from other sources. Determine if signing from an expert is necessary. Provide information on how the data was derived and determined. Can you determine the mean error in the data?
-5. [Spice up your results](https://github.com/gtoonstra/project-ion/wiki/Spicing-up-the-results), combine the data in a single report and give the end results to your customer.
+3. Use the data artifacts from 2 to derive other data like contour maps, cross sections, volume measurements, whatever is of interest to your customer. [Go to this page](https://github.com/gtoonstra/project-ion/wiki/List-of-artifacts) to see the range of possibilities and follow the videos, tutorials and workflows on how they achieved their results.
+4. [Combine your results](https://github.com/gtoonstra/project-ion/wiki/Spicing-up-the-results) in a single report and give the end results to your customer.
