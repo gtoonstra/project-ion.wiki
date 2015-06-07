@@ -7,4 +7,8 @@ The rationale behind project Ion is that the data you generate with a uav survey
 These stories characterize this difference in expectation much better: 
 > Imagine you're at home and the door bell rings. You open the door and there's a girl scout selling a "cookie baking kit" of flour, eggs and butter. Do you buy the kit or not?  Not so many people will, because there's work involved baking the cookies yourself afterwards. But wait!  The flour was made with a special home-made machine that reduces the cost from  to .10 only, surely you want to buy the kit right away? 
 
-> You head to a restaurant with a colleague and sit down at your reserved table. The chef comes out and drags you into his kitchen. The butter is in a frying pan and he tells you that he's going to be there the entire time to explain to you how to make the best salmon ever with your own oven-baked potatoes. 
+> You head to a restaurant with a colleague and sit down at your reserved table. The chef comes out and drags you into his kitchen. The butter is in a frying pan and he tells you that he's going to be there the entire time to explain to you how to make the best salmon ever with your own oven-baked potatoes and that you only pay half the price for the meal compared to other restaurants because you're cooking your own food.
+
+When you're at home watching the tele and someone is selling cookies, you may just buy them right away and be done with it, you're probably not in the mood for making cookies that afternoon. When you go to a restaurant, you go there for the service and not having to do anything yourself, so you can dedicate your time to talking to people about the topics of your interest.
+
+Project Ion is established to understand these disparities and to equip people who do not generally work with GIS with the knowledge and tools to deliver to expectations.
