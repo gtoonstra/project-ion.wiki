@@ -23,6 +23,6 @@ Project Ion was established to explain these disparities and to equip people who
 ## 4 steps to success
 
 1. Ensure [high quality data](https://github.com/gtoonstra/project-ion/wiki/How-to-guarantee-the-quality-of-survey-data).
-2. [Process your collected data](https://github.com/gtoonstra/project-ion/wiki/Post-processing-tools).
+2. [Process your collected data](https://github.com/gtoonstra/project-ion/wiki/Data-processing-tools).
 3. [Post-process the data and extract information](https://github.com/gtoonstra/project-ion/wiki/Visualization-techniques). Follow the link to see a videos, tutorials and workflows. You'll see how to perform some fundamental GIS processing steps all the way to volume measurement and complicated maths for specific scientific or industrial work.
 4. [Combine your results](https://github.com/gtoonstra/project-ion/wiki/Combine-your-results) into an attractive report and give this to your customer.
