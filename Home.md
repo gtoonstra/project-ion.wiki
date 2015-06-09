@@ -16,12 +16,13 @@ These stories characterize this difference in expectation much better:
 
 When you're at home watching the tele and someone rings the doorbell to sell cookies, you're much more likely to buy a finished end product (like actual cookies) than the ingredients to make them yourself.
 
-Project Ion is established to understand these disparities and to equip people who do not generally work with GIS (and many other tools) with the knowledge and tools to deliver to expectations.
+Project Ion was established to explain these disparities and to equip people who do not generally work with GIS (uav operators, etc.) with the knowledge and tools to deliver results congruent with the expectations of their clients (and hopefully beyond).
 
 ***
 
-## Let's get started in 4 steps:
-1. First, it's important to ensure the survey data is of [high quality](https://github.com/gtoonstra/project-ion/wiki/How-to-guarantee-the-quality-of-survey-data).
-2. The first thing to do is to [post process your photos](https://github.com/gtoonstra/project-ion/wiki/Post-processing-tools) with any of the tools capable to do this. The output of these are usually orthomosaics and digital elevation models.
-3. Use the data artifacts from 2 to derive other data like contour maps, cross sections, volume measurements, whatever is of interest to your customer. [Go to this page](https://github.com/gtoonstra/project-ion/wiki/Visualization-techniques) to see the range of possibilities and follow the videos, tutorials and workflows on how they achieved their results.
-4. [Combine your results](https://github.com/gtoonstra/project-ion/wiki/Combine-your-results) in a single report and give the end results to your customer.
+## This is a 4 step program
+
+1. [high quality data](https://github.com/gtoonstra/project-ion/wiki/How-to-guarantee-the-quality-of-survey-data).
+2. [know how to process your collected data](https://github.com/gtoonstra/project-ion/wiki/Post-processing-tools).
+3. [Post-process the data even further](https://github.com/gtoonstra/project-ion/wiki/Visualization-techniques). Follow the link to see a range of possibilities and follow the videos, tutorials and workflows on how they achieved their results. You'll see how to perform some fundamental GIS processing steps all the way to volume measurement and complicated maths for specific scientific or industrial work.
+4. [Combine your results](https://github.com/gtoonstra/project-ion/wiki/Combine-your-results) into an attractive report and give this to your customer.
