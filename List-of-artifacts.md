@@ -60,7 +60,9 @@ In QGIS, open the DEM. Then go to "Raster | Analysis | DEM" (same as for hillsha
 
 ### Putting the fundamentals together
 Here's an image after a bit of work in GIS. The DEM itself was 'classified' by dividing the entire dataset into five ranges of data. Now it's easy to see the bottom floor where work takes place, all the way to the tree tops in red. 
+
 [https://github.com/gtoonstra/project-ion/blob/master/wiki-images/quarry-classified-dem.jpg](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/quarry-classified-dem.jpg)
+
 The image however is very blotchy and it doesn't show anything about the terrain details. Adding a hillshade to this with 40% transparency and multiplying it over the classified dem, we see this:
 ![https://github.com/gtoonstra/project-ion/blob/master/wiki-images/quarry-hillshade.jpg](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/quarry-hillshade.jpg)
 A lot better. But we can exaggerate the boundaries a bit more by punching them out with the "slope map" in an effort to provide more information on the level of the terrain:
