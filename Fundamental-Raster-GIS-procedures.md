@@ -49,6 +49,7 @@ The slope map provides important data with regards to the accessibility of land 
 In QGIS, open the DEM. Then go to "Raster | Analysis | DEM" (same as for hillshading). Now instead, select the "slope" function. Use 111120 for the scale if you work with lat/lon data and not meters.
 
 **Extensive tutorials**
+
 [http://docs.qgis.org/2.2/en/docs/training_manual/rasters/terrain_analysis.html](http://docs.qgis.org/2.2/en/docs/training_manual/rasters/terrain_analysis.html)
 
 [http://www.gsd.harvard.edu/gis/manual/raster/](http://www.gsd.harvard.edu/gis/manual/raster/)
