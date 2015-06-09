@@ -65,3 +65,5 @@ The image however is very blotchy and it doesn't show anything about the terrain
 
 A lot better. But we can exaggerate the boundaries a bit more by punching them out with the "slope map" in an effort to provide more information on the level of the terrain:
 ![](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/slope-hillshade-dem.jpg)
+
+Remember: we started with a grey, georeferenced image containing only elevation data. The result is that we now have a colored image which is much clearer in depth perception and what the lay of the land is. What would you rather give your customer?  The DEM we derived from your post-processing tools or this much nicer image which took 5 minutes to generate?  The image has been scaled down for this wiki, but you can generate it in the same resolution as the source data.
