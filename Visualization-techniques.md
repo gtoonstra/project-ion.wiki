@@ -1,6 +1,6 @@
 # From orthomosaic and/or DEM
 
-[Fundamental GIS procedures](https://github.com/gtoonstra/project-ion/wiki/Fundamental-Raster-GIS-procedures)
+[Fundamental raster GIS procedures](https://github.com/gtoonstra/project-ion/wiki/Fundamental-Raster-GIS-procedures)
 
 ***
 
