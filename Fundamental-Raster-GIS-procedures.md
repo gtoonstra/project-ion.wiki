@@ -30,6 +30,7 @@ In QGIS, open your DEM image. Then Select "Raster | Analysis | DEM". Provide you
 When you have a DEM with lat/long coordinates in degrees and decimals, but elevation in meters, you need to apply a scale to factor of horizontal vs. vertical units (111120 around the equator). If you exported and projected to UTM, then your horizontal and vertical units are the same, so you don't need to apply the scaling. (This is why exporting to UTM saves you pain, remember?)
 
 **Extensive tutorials**
+
 [http://docs.qgis.org/2.2/en/docs/training_manual/rasters/terrain_analysis.html](http://docs.qgis.org/2.2/en/docs/training_manual/rasters/terrain_analysis.html)
 
 [https://vimeo.com/23458312](https://vimeo.com/23458312)
