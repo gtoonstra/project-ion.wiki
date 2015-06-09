@@ -20,7 +20,7 @@ Project Ion was established to explain these disparities and to equip people who
 
 ***
 
-## This is a 4 step program
+## 4 steps to success
 
 1. [high quality data](https://github.com/gtoonstra/project-ion/wiki/How-to-guarantee-the-quality-of-survey-data).
 2. [know how to process your collected data](https://github.com/gtoonstra/project-ion/wiki/Post-processing-tools).
