@@ -55,6 +55,7 @@ In QGIS, open the DEM. Then go to "Raster | Analysis | DEM" (same as for hillsha
 [http://www.gsd.harvard.edu/gis/manual/raster/](http://www.gsd.harvard.edu/gis/manual/raster/)
 
 **Cool visualization ideas**
+
 1. When you use 'color bands' to show your results, it stands out a lot more than a grey band image. Similar shades of the same color are difficult to perceive and thus don't provide a lot of information. In QGIS you can 'classify' specific slopes within a certain degree range and give that a different color. You can also clip out particular slopes so when you use overlays they don't add specific information.
 2. Slopes can be useful to add a bit of punch to height interpreted data if you multiply their values with the original data.
 
