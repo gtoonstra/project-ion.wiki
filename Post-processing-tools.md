@@ -8,7 +8,7 @@ Here's a list of tools that are capable of producing orthomosaics and DEM's:
 * 123Catch
 * ...
 
-**Tip 1**
+_**Tip 1**_
 When you export the orthomosaic and the DEM from the photogrammetry software for GIS purposes, try to export them with a UTM projection and annotate the filename with the datum, projection and utm zone. 
 
 The reason is that each raster file maintains x,y,z data about locations. When you use degrees in a WGS84/EPSG4326 projection, then your x,y coordinates for a small indicated area probably small decimals (since they're degrees), but your elevation data is probably in meters. A lot of software cannot deal with reprojecting and converting your numbers on the fly, so it's better to have the data in x,y,z units of equal magnitude. If not, you may get incorrect numbers for volume calculations, slope degrees, areas, distances and so on, or you end up having to apply complicated scaling formulas. 
