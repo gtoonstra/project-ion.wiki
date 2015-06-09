@@ -1,7 +1,10 @@
 # Project Ion
-Project Ion aims to provide tutorials, knowledge, workflows, scripts, videos, tools and links to increase the value of the data that you deliver to end clients. First, the project show how you can compile/extract new data from data you just collected by using a range of open-source and commercial tools. Second, the aim is to make those data diagrams, images and reports more visually appealing.
-Flying your drone, setting it up, calibrating, etc is not discussed here, there are so many other online places where that's explained. So project Ion is about all these other steps of actual data collection.  
+Project Ion aims to provide tutorials, knowledge, workflows, scripts, videos, tools and links to increase the value of the data that you deliver to end clients. First, the project shows how you can compile/extract new data from data you just collected by using a range of open-source and commercial tools. Second, the aim is to make those data diagrams, images and reports more visually appealing.
+
+Flying your drone, setting it up, calibrating, etc is not discussed here, there are so many other online places where that's explained. So project Ion is about all these other steps of actual data collection and processing:
+
 Given a set of photos, a video, an orthomosaic, a DEM... what do you do with those?  How do I measure the volume of a pile of sand?  Can I use my DEM to make an aspect map?  How do I generate a contour map for this mining client?  Can I use tools to simulate "what-if" scenarios on the water impact if we construct a dam on this bit of farmland?  How does the water flow away in this construction site?  How do I import a set of points from an on-site survey and show the region of interest borders in my orthophoto?  How do I import the data into 3D tools for further visualization by an architect?  How can I add 3D elements into my video?  How do I spice up my results to make it all look more visually appealing?
+
 ## Contact
 To send links, request access for collaboration, ask questions, you can send emails to the project on this email address: gisprojection@gmail.com
 ## Rationale
