@@ -17,6 +17,7 @@ Save the shapefile.
 You can now start adding features manually by drawing on the map. In QGIS, you need to click the pencil icon first to start editing. In the same bar, there are additional tools to change the feature paths, move the entire feature, and so forth.
 
 ** Stylize the feature**
+
 Define the colors, label the features, apply rule-based styling, there are a host of possibilities here.
 
 **Extended tutorials**
