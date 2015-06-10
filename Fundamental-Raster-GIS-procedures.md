@@ -54,10 +54,26 @@ In QGIS, open the DEM. Then go to "Raster | Analysis | DEM" (same as for hillsha
 
 [http://www.gsd.harvard.edu/gis/manual/raster/](http://www.gsd.harvard.edu/gis/manual/raster/)
 
+### Aspect map
+The aspect map provides data with regards to the azimuth of the land; 360=north, 90=east, 180=south, 270=west. The grey band doesn't really visualize this well because of the way how pixels get represented on screen and the fact that pixel values are angles, not intensities. You should probably classify the directions to improve the visualization if that's required, but the map is probably more useful as data.
+
+Aspect (and slope maps) are useful when installing solar panels (which should usually be perpendicular to the rays of the sun to optimize yield), in architecture to determine the angles of the sun at times of day in the room, etc.
+
+![Aspect map](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/raster-aspect.jpg)
+
+**Quick Guide**
+In QGIS, open the DEM. Then go to "Raster | Analysis | DEM" (same as for hillshading). Now instead, select the "aspect" function.
+
+**Extensive tutorials**
+
+[http://docs.qgis.org/2.2/en/docs/training_manual/rasters/terrain_analysis.html](http://docs.qgis.org/2.2/en/docs/training_manual/rasters/terrain_analysis.html)
+
+[https://www.youtube.com/watch?feature=player_detailpage&v=McnSdEpa9QU#t=383](https://www.youtube.com/watch?feature=player_detailpage&v=McnSdEpa9QU#t=383)
+
 **Cool visualization ideas**
 
-1. When you use 'color bands' to show your results, it stands out a lot more than a grey band image. Similar shades of the same color are difficult to perceive and thus don't provide a lot of information. In QGIS you can 'classify' specific slopes within a certain degree range and give that a different color. You can also clip out particular slopes so when you use overlays they don't add specific information.
-2. Slopes can be useful to add a bit of punch to height interpreted data if you multiply their values with the original data.
+1. Classify the azimuth angles to visualize the direction of hillsides.
+2. Combine the slope map with the aspect map. Hue determines the aspect, the saturation determines the slope angle). See: [http://blogs.esri.com/esri/arcgis/2008/05/23/aspect-slope-map/](http://blogs.esri.com/esri/arcgis/2008/05/23/aspect-slope-map/)
 
 ### Putting the fundamentals together
 Here's an image after a bit of work in GIS. The DEM itself was 'classified' by dividing the entire dataset into five ranges of data. Now it's easy to see the bottom floor where work takes place, all the way to the tree tops in red. 
