@@ -16,3 +16,8 @@ Result:
 and a report of the transformation:
 
 ![report](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/georef-report.jpg)
+
+**Interesting ideas**
+
+It should be possible to create orthomosaics of different bands of the same location, even in different flights, and then georeference them together and merge the bands. If you were to do this picture by picture, there may not be substantial overlap between pictures. Once the bands are joined together in a larger image, it should be possible to use mathematical functions between them (like NDVI and other operations). 
+
