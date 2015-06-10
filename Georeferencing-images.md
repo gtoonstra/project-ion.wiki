@@ -2,7 +2,7 @@ You may have orthomosaics that show an area pretty well, but the image itself is
 
 You do not necessarily need to re-fly that area to improve on the coordinates. QGIS and other GIS tools can geo-reference the raster image for you, so that you can save it as a GeoTIFF for example with the reference coordinates in the image.
 
-I found this photo online from an area near yorkshire. It's just a JPEG shot pretty much straight down, not georeferenced at all:
+I found this photo online from an area near yorkshire (knaresborough). It's just a JPEG shot pretty much straight down, not georeferenced at all:
 
 ![image](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/aerial-photography-yorkshire-2.jpg)
 
