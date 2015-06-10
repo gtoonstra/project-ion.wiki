@@ -8,7 +8,7 @@ You may ask the question:"Why not simply draw over a map in inkscape, isn't that
 
 **Create a layer**
 
-Click the "New shapefile layer" function in QGIS. Specify a sensible CRS. Specify if you want to create points, lines or polygons in this layer (you cannot mix, unfortunately). As soon as you select the feature type, you should also provide "attributes", which provide additional data on each point, line or area. These attributes are useful later if they do contain good data, because they can be used to change your display properties on the fly.
+Click the "New shapefile layer" function in QGIS. Specify a sensible CRS. Specify if you want to create points, lines or polygons in this layer (you cannot mix, unfortunately). As soon as you select the feature type, you should also provide "attributes", which provide additional data on each point, line or area. These attributes are useful later, because they can be used to change your display properties on the fly. For example color areas < 100m2 blue, between 100-200 yellow and above 200 red.
 
 Save the shapefile.
 
@@ -24,8 +24,6 @@ Define the colors, label the features, apply rule-based styling, there are a hos
 
 [http://docs.qgis.org/2.8/en/docs/training_manual/create_vector_data/index.html](http://docs.qgis.org/2.8/en/docs/training_manual/create_vector_data/index.html)
 
-**Cool visualization ideas**
 
-1. ...
 
 
