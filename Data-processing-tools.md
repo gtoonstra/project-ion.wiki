@@ -13,7 +13,9 @@ When you export the orthomosaic and the DEM from the photogrammetry software for
 
 The file always stores whatever unit you use for the coordinates in their native unit, so if you use degrees, then you get much smaller numbers. Some softwares are unable to project/convert these units directly, so then you may get strange results in volumetric calculations and other operations involving the extra Z component (slope, hillshade, etc). This happens because the Z axis is in a totally different unit. Pay attention: **may**, your software may work fine.
 
-UTM is such a projection, but it is important to indicate if the data was derived from a WGS84 datum and for completeness, indicate the UTM zone you used for the projection. Example: dem_surveyx_wgs84_utm25s.tif
+UTM is such a projection, but it is important to indicate if the data was derived from a WGS84 datum and for completeness, indicate the UTM zone you used for the projection. 
+
+**Example:** dem_surveyx_wgs84_utm25s.tif
 
 For more info on UTM, see [here](http://www.dmap.co.uk/utmworld.htm) and [here](http://en.wikipedia.org/wiki/Universal_Transverse_Mercator_coordinate_system).
 
