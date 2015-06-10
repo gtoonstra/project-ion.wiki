@@ -11,7 +11,7 @@ The workflow is explained here: [http://www.qgistutorials.com/en/docs/georeferen
 
 Result:
 
-![modified](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/aerial-photography-yorkshire-2_modified.tif)
+![result](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/aerial-photography-yorkshire-2-result.jpg)
 
 and a report of the transformation:
 
