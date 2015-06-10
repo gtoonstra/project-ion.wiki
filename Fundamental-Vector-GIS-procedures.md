@@ -2,6 +2,8 @@ Fundamental vector GIS procedures are mostly about drawing on maps. Vector eleme
 
 You may ask the question:"Why not simply draw over a map in inkscape, isn't that also a vector drawing tool?". Those tools are not georeferenced, so next time you make an orthophoto in the same location and that has a slightly different GSD and/or area, your vector shapes that you took so long to create won't fit and you need to draw everything again. 
 
+![](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/vector-simple.jpg)
+
 ## Quick guide in 3 steps
 
 **Create a layer**
