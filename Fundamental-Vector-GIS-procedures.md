@@ -8,15 +8,13 @@ You may ask the question:"Why not simply draw over a map in inkscape, isn't that
 
 **Create a layer**
 
-Click the "New shapefile layer" function in QGIS. Specify a sensible CRS. Specify if you want to create points, lines or polygons in this layer (no mixing, unfortunately). As soon as you select the feature type, you should also provide "attributes". You can always add more later. Attributes are like extra data for your features: a point may have a name to denote a location, a line may indicate an overhanging cable that is otherwise identified by some serial number, an area may have some associated number of inhabitants or percentage of X. Obviously, multiple attributes are allowed.
-
-You won't usually be entering data manually this way, there are obviously scripts and things you can run to create shapefiles that contain your data which then get plotted on your map, or simply import it from csv files (excel?).
+Click the "New shapefile layer" function in QGIS. Specify a sensible CRS. Specify if you want to create points, lines or polygons in this layer (you cannot mix, unfortunately). As soon as you select the feature type, you should also provide "attributes", which provide additional data on each point, line or area. These attributes are useful later if they do contain good data, because they can be used to change your display properties on the fly.
 
 Save the shapefile.
 
 **Add features**
 
-You can now start adding features manually by drawing on the map. In QGIS, you need to click the pencil icon first to start editing. In the same bar, there are additional tools to change the feature paths, move the entire feature, and so forth.
+You can now start adding features manually by drawing on the map. In QGIS, you need to click the pencil icon first to start editing. In the same bar, there are additional tools to change the feature nodes and move the entire feature.
 
 **Stylize the feature**
 
