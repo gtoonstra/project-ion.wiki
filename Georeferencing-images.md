@@ -15,4 +15,4 @@ Result:
 
 and a report of the transformation:
 
-[https://github.com/gtoonstra/project-ion/blob/master/wiki-images/georef-report.pdf](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/georef-report.pdf)
+![report](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/georef-report.jpg)
