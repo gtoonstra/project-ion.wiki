@@ -4,6 +4,8 @@
 
 [Fundamental vector GIS procedures](https://github.com/gtoonstra/project-ion/wiki/Fundamental-Vector-GIS-procedures)
 
+[Georeferencing images](https://github.com/gtoonstra/project-ion/wiki/Georeferencing-images)
+
 ***
 
 # From multispectral data (RGB/NIR)
