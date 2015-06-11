@@ -6,6 +6,8 @@
 
 [Georeferencing images](https://github.com/gtoonstra/project-ion/wiki/Georeferencing-images)
 
+[Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
+
 ***
 
 # From multispectral data (RGB/NIR)
