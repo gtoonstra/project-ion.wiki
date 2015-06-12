@@ -37,11 +37,5 @@ Higher quality runs produce significantly better results, especially if your den
 * DroneMapper
 ...
 
-## Video
-* KdenLive
-* Sony Las Vegas
-* iMovie
-* Final Cut Pro
-
 ## Meteorological data
 ...
