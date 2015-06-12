@@ -16,11 +16,5 @@
 
 ***
 
-# From video
-.....
-
-
-***
-
 # From meteorological data
 .....
