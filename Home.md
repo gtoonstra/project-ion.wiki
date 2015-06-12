@@ -8,15 +8,11 @@ Given a set of photos, a video, an orthomosaic, a DEM... what do you do with tho
 ## Contact
 To send links, request access for collaboration, ask questions, you can send emails to the project on this email address: gisprojection@gmail.com
 ## Rationale
-The rationale behind project Ion is that the data you generate with a uav survey mission goes a lot further than "just" an orthomosaic or a digital elevation model (DEM) and that the real value to the client doesn't stop there, but requires taking the data a couple of steps further. Even if you produce the ortho or DEM at a much lower rate than competitors, you may still fall short of the client's expectations because of that reason.
-These stories characterize this difference in expectation much better: 
-> Imagine you're at home and the door bell rings. You open the door and there's a girl scout selling a "cookie baking kit" of flour, eggs and butter. Do you buy the kit or not?  Not so many people will, because there's work involved baking the cookies yourself afterwards. But wait!  The flour was made with a special home-made machine that reduces the cost from 1 dollar to 0.10 only, surely you want to buy the kit right away? 
+The rationale behind project Ion is that the data you generate with a uav survey mission goes a lot further than "just" an orthomosaic or a digital elevation model (DEM). The real value of the data to the client doesn't stop there, but some additional couple of steps for information extraction are required. Even if you produce the ortho or DEM at a much lower rate than competitors, you may still fall short of the client's expectations.
 
-> You head to a restaurant with a colleague and sit down at your reserved table. The chef comes out and drags you into his kitchen. The butter is in a frying pan and he tells you that he's going to be there the entire time to explain to you how to make the best salmon ever with your own oven-baked potatoes and that you only pay half the price for the meal compared to other restaurants because you're cooking your own food. C'mon, how cool is it that you can make a meal under the supervision of a trained chef and pay half the price?
+A girl scout selling a "cookie baking kit" doesn't have as much of a chance as selling the kit vs. a girl scout selling ready-made cookies. Why?  It's about context. If you're on the couch after a long day watching a series, you may be compelled to purchase a ready-made product if that helps with an alternate cause, but not so much if you need to go into the kitchen for an hour putting the ingredients together. 
 
-When you're at home watching the tele and someone rings the doorbell to sell cookies, you're much more likely to buy a finished end product (like actual cookies) than the ingredients to make them yourself.
-
-Project Ion was established to explain these disparities and to equip people who do not generally work with GIS (uav operators, etc.) with the knowledge and tools to deliver results congruent with the expectations of their clients (and hopefully beyond).
+Project Ion was established to resolve these disparities and to equip people who do not generally work with GIS (uav operators, etc.) with the knowledge and tools to deliver results congruent with the expectations of their clients (and hopefully beyond).
 
 ***
 
