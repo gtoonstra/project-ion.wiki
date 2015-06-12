@@ -1,4 +1,4 @@
-## Normal saving
+## Saving a single layer
 
 You can save vector layers as a shapefile, but also as a CSV. If you specify "GEOMETRY=AS_XY(Z)" in the layer options and you write as a CSV, it will include the coordinates. This is an interesting thing: coordinates for points are relatively difficult to query in QGIS, you can't right-click anywhere to view them. My personal method is just to zoom in to a point to see the coordinates in the status bar or the method above with export to CSV.
 
