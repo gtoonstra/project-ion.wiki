@@ -4,8 +4,8 @@ Here's a list of tools that are capable of producing orthomosaics and DEM's:
 
 * Agisoft Photoscan (http://http://www.agisoft.com/)
 * Pix4D (https://pix4d.com/)
-* Dronemapper (online)
-* DroneDeploy (online)
+* https://dronemapper.com/ (online)
+* https://www.dronedeploy.com/ (online)
 * VisualSfM (http://ccwu.me/vsfm/) + CMPMVS ( http://ptak.felk.cvut.cz/sfmservice/websfm.pl?menu=cmpmvs )
 * 123Catch
 * ...
