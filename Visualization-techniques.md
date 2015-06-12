@@ -8,6 +8,8 @@
 
 [Calculating perimeter, area and volume](https://github.com/gtoonstra/project-ion/wiki/Calculating-perimeter,-area-and-volume)
 
+[Calculating volume difference (DEM/DSM difference)](https://github.com/gtoonstra/project-ion/wiki/Calculating-volume-difference)
+
 [Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
 
 ***
