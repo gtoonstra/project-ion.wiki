@@ -6,6 +6,8 @@
 
 [Georeferencing images](https://github.com/gtoonstra/project-ion/wiki/Georeferencing-images)
 
+[Calculating perimeter, area and volume](https://github.com/gtoonstra/project-ion/wiki/Calculating-perimeter,-area-and-volume)
+
 [Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
 
 ***
