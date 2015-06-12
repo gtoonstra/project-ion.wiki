@@ -5,6 +5,8 @@ Some tools that make volume measurement a lot easier:
 * Global Mapper (very good investment)
 * Virtual Surveyor (lots of other functions, performs functions in a 3D environment, so a very visual tool)
 * Sputnik (integrates very well with Photoscan). Sputnik can also load your data in KMZ format, which helps to reduce memory usage and reduce load times. This allows you to navigate your data a lot faster and easier.
+* 3D tools like Autocad (and Blender)
+* Point cloud/mesh tools like CloudCompare and MeshLab
 
 **GlobalMapper workflow**
 
@@ -31,4 +33,28 @@ Some tools that make volume measurement a lot easier:
 8. The CSV can then be imported into excel by using "export vector". I didn't find a way to remove the units from the numbers for easier post processing, but you can either replace the text with nothing in a text editor or just use the attributes as text values to be included in some GIS diagram. Beyond CSV, there are many more file formats to export to, including PDF and 3D PDF's. 
 
 9. Done!  You now have a list of stockpiles with names. I found that visualization of the data isn't as customizable as in QGIS, so you can return to QGIS to reimport the data you just created (export to SHP file with attributes) and make a pretty report there.
+
+**Sputnik workflow**
+
+Export data to KMZ first (including a "DEM"  KMZ). Import that into sputnik. For the rest, see here:
+
+[https://www.youtube.com/watch?v=z307ReHBuTA](https://www.youtube.com/watch?v=z307ReHBuTA)
+
+**Using 3D tools**
+
+These tools *require* you to export your data to suitable units like UTM. You should be able to export to OBJ from either photoscan or pix4d with a decent vertex density, otherwise your measurements get very coarse. 
+
+Sometimes Z isn't used as up, so you have to rotate the model 90 degrees first over the X or Y axis.
+
+From here, things immediately get hairy. There are multiple approaches:
+* Remove things you don't need first to speed up the environment. The exported model is very dense. Keep removing things until you're done.
+* Specify each vertex you want to have as part of the model and then "cut"  the model in two and delete the part you don't want.
+* Rotate the model until you've aligned the reference plane with the viewing direction, then box select the mesh you want.
+* Use scissoring or 'free-hand' tools to make rough cuts of the model, then refine.
+
+Eventually you need to close the mesh. If you want to apply a specific reference plane, then you need to insert that plane and use an intersection. To close up a mesh, you typically have to select all vertices around the outer ring and select the "close mesh" function.
+
+Now you can calculate the volume.
+
+Note that this volume uses the flat-shaded version of the mesh. 
 
