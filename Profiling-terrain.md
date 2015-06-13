@@ -10,3 +10,9 @@ There's a vector layer that describes the cutout lines, which is useful to inclu
 
 Unfortunately you can't generate a set of profiles from this plugin as a batch operation, so you have to click another profile line, adjust scale, save the graph with a proper filename and work forward from there and at the end combine all the results together.
 
+## Other tools
+
+Tools that have more direct and easier to use functions for terrain profiling:
+
+* Virtual surveyor
+* ...
