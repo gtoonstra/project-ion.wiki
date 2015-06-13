@@ -1,32 +1,8 @@
-### Accuracy & Precision
+### About accuracy and precision
 
-**What is accuracy?**
+Read about it at a separate page:
 
-> the degree to which the result of a measurement, calculation, or specification conforms to the correct value or a standard.
-
-**What is precision?**
-
-> refinement in a measurement, calculation, or specification, especially as represented by the number of digits given.
-
-So, precision is about how many digits after the comma you **should** support, given the context of the measurements. Accuracy is how close to the real value you expect to be.
-
-> It is possible to read out very precise measurements of a sensor, but they need not be very accurate.
-
-If you understand that phrase, you understand the difference between the two. Unfortunately, the two meanings continue to be used interchangeably, so it's up to you to understand what's meant in that context.
-
-### Expected accuracy with the uav's GPS
-
-The accuracy of a standard GPS is good enough for the navigation of the vehicle itself, but when you look at the real accuracy, it isn't all that great. GPS works by measuring the time of flight of signals coming from satellites. This means that in order to understand how the position determination works of a GPS, you can imagine as if each satellite has a big sphere around it. Every point on the hull of the sphere corresponds to a potential point you could be. When you put many of these spheres together and the satellites are not all in the same location, you can establish an estimate of where the receiver really is located.
-
-There are a number of effects that cause errors in GPS. [Here's a link on wikipedia](https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System) that lists the most important ones.
-
-Most vehicle GPS's are L1 band only and of reasonable quality, which allows the vehicle's position to be accurate to about 5 meters. One shouldn't really expect more precision than 3 meters.
-
-When there are high rise buildings, rock faces or metal buildings nearby, it's clear that the GPS signal can be severely affected, significantly reducing the quality.
-
-Another issue that affects the precision of the position are the filtering settings on the device itself. Some GPS devices apply "pedestrian settings", where the Z component doesn't typically change as much, but the horizontal components X&Y may. The speed of the pedestrian is considered limited, so flying around with such a module is really dangerous. To be able to use a GPS on a moving vehicle, you should use the proper application area, so that the GPS filtering capabilities do not suppress the performance of the sensor capabilities, even if that accuracy isn't all that great.
-
-There are some effects that are random in nature, so the position readings have an equal chance of being on the right or left or north or south. Other effects however are longer lasting and may cause a translation of the actual position in any direction for a longer amount of time. This means that you should be wary of a global shift in your data if you rely on the vehicle's GPS to determine the position of the camera.
+[About accuracy and precision](https://github.com/gtoonstra/project-ion/wiki/About-accuracy-and-precision)
 
 ### Time delay between photo trigger and actual shutter action
 
@@ -38,17 +14,26 @@ Another issue is that the frequency of the readouts of the GPS of many vehicle G
 
 If you're using a camera with GPS, it's usually mounted under or within the vehicle where GPS reception is pretty bad. That means that the positions derived from there are not usually good. The other issue is that such GPS readings use a filtering method calibrated for pedestrians and you'll see large deviations in the final processing just after the vehicle has taken a turn. The GPS position appears to not being able to make the turn and causes large deviations.
 
-### Good news
+### Model fitting
 
-It all sounds like bad news up to now, but as indicated before, there are many error components in the signal that are binomially distributed. This means they're well randomized and could be on the left or right, north or south from the actual position. When you take a very, very large number of sensor readings, eventually these random error components get cancelled out and after many readings, you'll asymptotically converge to the actual reading as long as the environment doesn't change (that means, fixed sensor position, static world). 
+It all sounds like bad news up to now, but as indicated before, there are many error components in the signal have a normal distribution (they are randomly located around the real value). When you take many, many samples and use those samples to calculate your estimate, that estimate over more samples asymptotically converges to the real value. This is valid for situations where the sensor and the world doesn't change, so they're both fixed.
 
-In the worst case, nothing is fixed, so the readings are unreliable with a known error component including the random error. In the best case, both the world and the sensor are fixed and you converge.
+In the worst case, nothing is fixed, so the readings have a certain accuracy associated with them around the real value. In the best case, both the world and the sensor are fixed and over many samples you converge.
 
-In photogrammetry, it's an inbetween case. The world that's being surveyed is pretty much static with some dynamic changes here and there (vegetation movements caused by wind, people leaving, cars passing by), but the majority of points being analyzed don't move for the duration of the mission.
+Photogrammetry is an inbetween case. The world is assumed not to change, but the sensor itself moves over the terrain. There are some elements in the world that do change (leaving cars, moving vegetation), but that number is considered too low to have significant impact.
 
-The vehicle itself is moving though, which in this case means the camera's position and attitude changes continuously. Once you figure out a camera position though, the observed points from that camera should be relatively consistent, except for the constant, consistent errors that may apply.
+Photogrammetry builds up a model from measurements and the number of 3D points in that model is huge in comparison to the positions of each camera (photo) that you have. So there's lots of room to figure out what the real position of the camera is. This is an iterative process:
 
-All this means that in practice, even though the accuracy of a single reading from a GPS may be 5 meters, as soon as you fly through an area and take 200-300 readings (the photo positions), a large component of the random errors get cancelled out and your accuracy will therefore have improved by quite a bit. Usually the photogrammetry software prints the observed standard deviation in the model after processing.
+* Figure out the position of cameras and specify a 'camera matrix' with a bunch of parameters specifying position, lens distortion and focal lengths.
+* Determine visible matching 2D points and triangulate 3D points through the matrices.
+* Figure out the error, improve the parameters
+* From improved matrices, retriangulate the 3D points.
+
+This is basically a process of model fitting, where the camera positions and distortions are allowed to change. Eventually the model settles, when the iterative process perceives there are no further improvements that can be made by changing the parameters.
+
+So if you assume that the world is static, then the bunch of cameras got repositioned using the data from those measurements (thousands of points), thereby improving the position significantly. This will have removed large parts of the random errors that exist. However, if there are consistent errors (all positions are 2 meters to the east), then this iterative process will not be able to cancel those.
+
+If you have consistent errors related to another parameter like flying direction, for example some filter that overestimates the actual position in the forward direction, then you can deal with such errors by not flying each lane in the same direction.
 
 ### Model accuracy
 
@@ -74,9 +59,17 @@ This means that besides the model being somewhat offset from the horizontal posi
 
 ### Accuracy concerns
 
-The concern you should have about the model accuracy is the concern of scale. If the model accuracy is far off, then any measurements you take (distance, volume) will be off as well.
+There are two main concerns in photogrammetry:
+* Correct scale
+* Correct absolute positioning in the world
 
-The concern you should have about absolute accuracy is only how well it is positioned in the actual world location. If you use algorithms that use an external reference plane or elevation reference (sea level for example), then deviations in absolute accuracy are also not desirable.
+Guaranteeing correct scale is a lot easier. You can use measuring bars and indicate what the real distance should be between two points. 
+
+As indicated before, the absolute positioning including "attitude" of the model is a lot harder, especially because the elevation has a larger error component. 
+
+It's therefore better to use methods that use a "relative" method for determining position (like RTK), instead of taking individual isolated readings from a single GPS.
+
+The error for the base station (the reference) may still be as high as the expected GPS accuracy itself, but all other points that were established in reference to that station will probably be accurate to 10cm precise, even in elevation (assuming you get a proper fix and not get caught in an integer ambiguity). 
 
 ### High accuracy GPS tools
 
@@ -118,7 +111,7 @@ In other words, with these positions from simple L1 RTK modules you will be able
 
 Cross validation is the method used to validity the built model with the collected data is correct and to measure the variation of the error inbetween the ground control points for example. Of particular interest is the error that can be expected inbetween control points. When you build the model, it's pretty obvious that the error close to a control point will be very small. What's not often well quantified is the error that can be expected between the points or at a reasonable distance away from there.
 
-### Ground control planning
+### Ground control points planning
 
 Most photogrammetric post-processing software only requires 5 control points to initiate processing. This doesn't mean that 5 GCP's is always enough for every mission.
 
@@ -126,11 +119,26 @@ How many points are really needed depends on a number of factors:
 * the quality of the camera sensor, the optics and the amount of distortion of the lens
 * the size of the area to be surveyed
 * the accuracy of the method for determining the ground control points
-* the amount of vegetation and other 'dynamic' objects in the survey area like water
-* if there are uniform areas in the survey area, like sand of exactly the same color
+* the expected accuracy
+
+Here's a great post on diydrones about this issue:
+
+[http://diydrones.com/profiles/blogs/how-accurate-are-your-maps-and-models](http://diydrones.com/profiles/blogs/how-accurate-are-your-maps-and-models)
+
+Notice especially how gcp's near the borders and near vegetation have larger error components.
+
+### Flight planning
+
+When you post process survey data, it becomes apparent that the generated points and data at the borders of the survey area have much less precision vs. the data that has many more matches. In fact, you may see large distortion near the borders. These larger distortions seem to appear from the lane of flight at the boundaries outward.
+
+As GPS can be 5m off and there is wind and some tilt to remain on track, I use the following method:
+* Determine the exact boundaries of the area to be surveyed
+* Plan the flight and verify that the legs and coverage is reasonable and actually covers that area. Adjust the flying direction to align the legs with one border
+* Grow the area by 10 meters
 
 ### Rules of thumb
 
 * The expected horizontal accuracy of your model is about 1x the GSD.
 * The expected vertical accuracy of your model is about 3x the GSD.
 * The accuracy is a mean, so inbetween ground control points you should expect the error to increase up to 3x the GSD, depending the distance. This means you need to establish a correct distance between ground control points, which depends on camera quality, whether you have obliqueness in images, etc.
+* Survey beyond the exact borders of the area to be surveyed to guarantee you get decent coverage and no significant distortions within your survey area due to poor photo coverage.
