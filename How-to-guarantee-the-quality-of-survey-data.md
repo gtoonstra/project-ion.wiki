@@ -1,6 +1,6 @@
 ### About accuracy and precision
 
-Read about it at a separate page:
+Read about it on a separate page:
 
 [About accuracy and precision](https://github.com/gtoonstra/project-ion/wiki/About-accuracy-and-precision)
 
