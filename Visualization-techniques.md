@@ -10,6 +10,8 @@
 
 [Calculating volume difference (DEM/DSM difference)](https://github.com/gtoonstra/project-ion/wiki/Calculating-volume-difference)
 
+[Profiling terrain](https://github.com/gtoonstra/project-ion/wiki/Profiling-terrain)
+
 [Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
 
 ***
