@@ -14,6 +14,10 @@ Another issue is that the frequency of the readouts of the GPS of many vehicle G
 
 If you're using a camera with GPS, it's usually mounted under or within the vehicle where GPS reception is pretty bad. That means that the positions derived from there are not usually good. The other issue is that such GPS readings use a filtering method calibrated for pedestrians and you'll see large deviations in the final processing just after the vehicle has taken a turn. The GPS position appears to not being able to make the turn and causes large deviations.
 
+**Tip**
+
+For these cameras with GPS, although the position isn't very accurate, but the camera usually gets synchronized with the GPS time, which is incredibly accurate. So if you fly at 5 m/s and the timestamp in the photo is accurate to the second, you can relocate your photos to be 5m accurate using the autopilot log. Just compare the timestamps in the log and interpolate between the positions.
+
 ### Model fitting
 
 It all sounds like bad news up to now, but as indicated before, there are many error components in the signal have a normal distribution (they are randomly located around the real value). When you take many, many samples and use those samples to calculate your estimate, that estimate over more samples asymptotically converges to the real value. This is valid for situations where the sensor and the world doesn't change, so they're both fixed.
