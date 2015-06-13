@@ -78,12 +78,6 @@ The concern you should have about the model accuracy is the concern of scale. If
 
 The concern you should have about absolute accuracy is only how well it is positioned in the actual world location. If you use algorithms that use an external reference plane or elevation reference (sea level for example), then deviations in absolute accuracy are also not desirable.
 
-### Rules of thumb
-
-* The expected horizontal accuracy of your model is about 1x the GSD.
-* The expected vertical accuracy of your model is about 3x the GSD.
-* The accuracy is a mean, so inbetween ground control points you should expect the error to increase up to 3x the GSD, depending the distance. This means you need to establish a correct distance between ground control points, which depends on camera quality, whether you have obliqueness in images, etc.
-
 ### High accuracy GPS tools
 
 So using the vehicle's GPS is great for a quick "reconnaisance run", but I doubt whether it can be used for serious engineering work, because the elevation and horizontal position needs to be pretty precise.
@@ -116,9 +110,27 @@ In post processing you can also derive the positions of other modules around the
 
 The idea here is that the reference station records at least 2 hours, which should converge to a position of about 50cm already. Then you read out the reference position and reuse the same file to do a processing run, where you now use the position as a reference to determine the error correction to be applied to the other rover readings.
 
-Even if the data is slightly off " 
+Because you use a reference station, RTK readings and post processing sessions are relative. You apply an estimate of a position to the base station (which, yes, may be slightly wrong) but all other rover positions are relative to that (minus potential large errors that could creep up due to integer ambiguities. beware!), so will have the same absolute error, but will be accurate to centimeter level in relation to the base station.
 
-Explain how to acquire good data, steps involved
+In other words, with these positions from simple L1 RTK modules you will be able to get correct scale for the entire model, but the entire model may be off by the absolute error of the reference base station. However, your model will never be tilted, nor have varying scale. This is very different when you collect the ground control points using independent, inaccurate GPS readings.
 
-### Preparing for a field test and cross validation
+### Cross validation
 
+Cross validation is the method used to validity the built model with the collected data is correct and to measure the variation of the error inbetween the ground control points for example. Of particular interest is the error that can be expected inbetween control points. When you build the model, it's pretty obvious that the error close to a control point will be very small. What's not often well quantified is the error that can be expected between the points or at a reasonable distance away from there.
+
+### Ground control planning
+
+Most photogrammetric post-processing software only requires 5 control points to initiate processing. This doesn't mean that 5 GCP's is always enough for every mission.
+
+How many points are really needed depends on a number of factors:
+* the quality of the camera sensor, the optics and the amount of distortion of the lens
+* the size of the area to be surveyed
+* the accuracy of the method for determining the ground control points
+* the amount of vegetation and other 'dynamic' objects in the survey area like water
+* if there are uniform areas in the survey area, like sand of exactly the same color
+
+### Rules of thumb
+
+* The expected horizontal accuracy of your model is about 1x the GSD.
+* The expected vertical accuracy of your model is about 3x the GSD.
+* The accuracy is a mean, so inbetween ground control points you should expect the error to increase up to 3x the GSD, depending the distance. This means you need to establish a correct distance between ground control points, which depends on camera quality, whether you have obliqueness in images, etc.
