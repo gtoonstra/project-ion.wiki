@@ -12,9 +12,9 @@
 
 [Profiling terrain](https://github.com/gtoonstra/project-ion/wiki/Profiling-terrain)
 
-[Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
-
 [Automated feature detection](https://github.com/gtoonstra/project-ion/wiki/Automated-feature-classification)
+
+[Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
 
 ***
 
