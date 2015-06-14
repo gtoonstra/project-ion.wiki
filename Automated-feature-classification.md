@@ -32,8 +32,12 @@ Notice how inside the gravel area it also detects vegetation. There's actually g
 
 The purple bits in the gravel area all the way at the bottom turn up because the gravel is very grey there, very similar to the roof definition I specified.
 
-( 
-TBD: 
-* Run further algo's on the raster classes data to clump them together and generalize
-* Extract vector data from raster data according to class
-)
+You can now run another operation called "r.neighbors" from GRASS on the result to remove the noisy speckles from the data. If you were to vectorize now, it would show a polygon for each point that differs from its neighboring raster points, which can easily lead to thousands of polygons. A raster operation like neighbors or a "majority filter" in Saga generalize the raster. In "r.neighbors", you can use the "mode" operator with a kernel of 5-9 for example.
+
+Result:
+
+![classification neighbors](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/classification_neighbors.jpg)
+
+and after vectorization now (~4400 features):
+
+![vectorized features](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/classification_vectorized.jpg)
