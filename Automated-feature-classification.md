@@ -24,6 +24,8 @@ Possible result:
 
 ![classification](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/classification.jpg)
 
+![ortho switzerland](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/ortho_switzerland.jpg)
+
 Green is the wooded area, greyish the gravel and roads, black things that look like coal and purple the roofs. As you can see, the classification is not perfect, as roof and coal areas appear in places with a lot of shadow, but it does a very good job at detecting wood and grass. 
 
 Notice how inside the gravel area it also detects vegetation. There's actually grass there, so that was done correctly.
