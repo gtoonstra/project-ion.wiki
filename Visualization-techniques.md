@@ -16,6 +16,8 @@
 
 [Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
 
+[Visualizing GIS data in 3D with blender](https://github.com/gtoonstra/project-ion/wiki/Visualizing-data-in-3D-with-blender)
+
 ***
 
 # From multispectral data (RGB/NIR)
