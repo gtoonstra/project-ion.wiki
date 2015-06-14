@@ -38,4 +38,18 @@ To get a rough, but correctly rendered model you'd follow this workflow. It's pr
 
 ![Blender result](https://github.com/gtoonstra/project-ion/blob/master/wiki-images/qgis-blender-result.jpg)
 
+[Taken from this blog](http://kodex.tumblr.com/post/37038839550/visualising-qgis-data-with-blender), which probably provides some more details.
 
+## Alternatives
+
+There are other ways to import data. Here's a script+wiki that uses QGIS data and a similar method, but keeps original coordinates around, imports actual shapefiles, etc.:
+
+[https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid](https://github.com/domlysz/BlenderGIS/wiki/Import-DEM-grid)
+
+There are scripts here and there to perform imports of openstreetmap data:
+
+[https://github.com/vvoovv/blender-geo/wiki/Import-OpenStreetMap-%28.osm%29](https://github.com/vvoovv/blender-geo/wiki/Import-OpenStreetMap-%28.osm%29)
+
+Here's a video showing the use of "osm2world", which converts osm data into OBJ files for a slightly more pleasing result.
+
+[https://www.youtube.com/watch?v=9J5Q1RUGZCU](https://www.youtube.com/watch?v=9J5Q1RUGZCU)
