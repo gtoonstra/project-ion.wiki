@@ -14,6 +14,8 @@
 
 [Exporting data](https://github.com/gtoonstra/project-ion/wiki/Exporting-data)
 
+[Automated feature detection](https://github.com/gtoonstra/project-ion/wiki/Automated-feature-classification)
+
 ***
 
 # From multispectral data (RGB/NIR)
